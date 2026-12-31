@@ -55,8 +55,8 @@ Hi, I’m a geographer and forest researcher working at the intersection of spat
 - **[lgse/strata](https://github.com/lgse/strata)** ![Stars](https://img.shields.io/github/stars/lgse/strata?style=flat&color=e3b341) [![PR #405](https://img.shields.io/badge/PR_%23405-merged-8957e5?style=flat&logo=github)](https://github.com/lgse/strata/pull/405)  
   *Adapted file chooser window bounds to monitor dimensions on scaled and small screens.*
 
-- **[userisaziz/google-maps-leads-scraper](https://github.com/userisaziz/google-maps-leads-scraper)** ![Stars](https://img.shields.io/github/stars/userisaziz/google-maps-leads-scraper?style=flat&color=e3b341) [![PR #47](https://img.shields.io/badge/PR_%2347-merged-8957e5?style=flat&logo=github)](https://github.com/userisaziz/google-maps-leads-scraper/pull/47)  
-  *Added GeoJSON export support for scraping jobs and campaigns.*
+- **[userisaziz/google-maps-leads-scraper](https://github.com/userisaziz/google-maps-leads-scraper)** ![Stars](https://img.shields.io/github/stars/userisaziz/google-maps-leads-scraper?style=flat&color=e3b341) [![PR #47](https://img.shields.io/badge/PR_%2347-merged-8957e5?style=flat&logo=github)](https://github.com/userisaziz/google-maps-leads-scraper/pull/47) [![PR #53](https://img.shields.io/badge/PR_%2353-merged-8957e5?style=flat&logo=github)](https://github.com/userisaziz/google-maps-leads-scraper/pull/53)  
+  *Added GeoJSON export support for scraping jobs and campaigns; fixed map focus on job bounds, improved pin hover precision, and added a lead details popup on click.*
 
 - **[wesleygrimes/omastorm](https://github.com/wesleygrimes/omastorm)** ![Stars](https://img.shields.io/github/stars/wesleygrimes/omastorm?style=flat&color=e3b341) [![PR #85](https://img.shields.io/badge/PR_%2385-closed-6e7681?style=flat&logo=github)](https://github.com/wesleygrimes/omastorm/pull/85)  
   *Implemented Brazilian meteorological radar network (REDEMET) support for the weather radar engine.*
