@@ -21,7 +21,7 @@ Hi, I’m a geographer and forest researcher working at the intersection of spat
 ## What I Work On
 
 - **LULUCF, REDD+ & Forest Carbon** — Deforestation monitoring, spatial carbon accounting, and remote sensing/field workflows across the Brazilian Amazon (`Google Earth Engine`, `QGIS`, `ArcGIS`, `LiDAR`, `UAV/GNSS`).
-- **Geospatial Engineering & ML** — Biomass modelling, scarce-label land-cover classification, and automated spatial data pipelines (`R`, `lidR`, `Python`, `GeoPandas`, `PostGIS`, `SQL`).
+- **Geospatial Engineering & ML** — Biomass modelling, land-cover classification, and automated spatial data pipelines (`R`, `lidR`, `Python`, `GeoPandas`, `PostGIS`, `SQL`).
 - **Geospatial Web & Open Source** — Interactive mapping applications, Linux desktop plugins, and contributions to open-source geospatial tools (`TypeScript`, `React`, `Leaflet`, `Turf.js`).
 
 ---
